@@ -1,0 +1,3 @@
+[submodule "ai-town"]
+	path = ai-town
+	url = https://github.com/a16z-infra/ai-town.git

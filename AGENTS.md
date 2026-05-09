@@ -9,6 +9,9 @@
 | `./openspec/` | Spec-driven development contracts (OpenSpec) | ✅ WRITE HERE |
 | `./analysis/` | Artifacts from source analysis (graphs, schema maps, notes) | ✅ WRITE HERE |
 
+| `./port.nd` | contains more details info on the source project, and a quick reference onraylib and similar it is for additional info
+
+
 **Never modify files inside `./ai-town/`. Always read it, never write it.**
 Always check `./openspec/changes/` for an active proposal before implementing anything.
 If no proposal exists for a module, create one first and wait for approval.

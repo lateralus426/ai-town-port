@@ -1,0 +1,5170 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "main.tsx",
+      "source_location": "L1",
+      "id": "main_tsx",
+      "community": 4,
+      "norm_label": "main.tsx"
+    },
+    {
+      "label": "toasts.ts",
+      "file_type": "code",
+      "source_file": "toasts.ts",
+      "source_location": "L1",
+      "id": "toasts_ts",
+      "community": 2,
+      "norm_label": "toasts.ts"
+    },
+    {
+      "label": "toastOnError()",
+      "file_type": "code",
+      "source_file": "toasts.ts",
+      "source_location": "L3",
+      "id": "src_toasts_toastonerror",
+      "community": 2,
+      "norm_label": "toastonerror()"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "App.tsx",
+      "source_location": "L1",
+      "id": "app_tsx",
+      "community": 4,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "App.tsx",
+      "source_location": "L20",
+      "id": "src_app_home",
+      "community": 4,
+      "norm_label": "home()"
+    },
+    {
+      "label": "vite-env.d.ts",
+      "file_type": "code",
+      "source_file": "vite-env.d.ts",
+      "source_location": "L1",
+      "id": "vite_env_d_ts",
+      "community": 11,
+      "norm_label": "vite-env.d.ts"
+    },
+    {
+      "label": "PlayerDetails.tsx",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L1",
+      "id": "components_playerdetails_tsx",
+      "community": 2,
+      "norm_label": "playerdetails.tsx"
+    },
+    {
+      "label": "onStartConversation()",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L90",
+      "id": "components_playerdetails_onstartconversation",
+      "community": 2,
+      "norm_label": "onstartconversation()"
+    },
+    {
+      "label": "onAcceptInvite()",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L97",
+      "id": "components_playerdetails_onacceptinvite",
+      "community": 2,
+      "norm_label": "onacceptinvite()"
+    },
+    {
+      "label": "onRejectInvite()",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L108",
+      "id": "components_playerdetails_onrejectinvite",
+      "community": 2,
+      "norm_label": "onrejectinvite()"
+    },
+    {
+      "label": "onLeaveConversation()",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L119",
+      "id": "components_playerdetails_onleaveconversation",
+      "community": 2,
+      "norm_label": "onleaveconversation()"
+    },
+    {
+      "label": "pendingSuffix()",
+      "file_type": "code",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L133",
+      "id": "components_playerdetails_pendingsuffix",
+      "community": 2,
+      "norm_label": "pendingsuffix()"
+    },
+    {
+      "label": "Character.tsx",
+      "file_type": "code",
+      "source_file": "components/Character.tsx",
+      "source_location": "L1",
+      "id": "components_character_tsx",
+      "community": 8,
+      "norm_label": "character.tsx"
+    },
+    {
+      "label": "parseSheet()",
+      "file_type": "code",
+      "source_file": "components/Character.tsx",
+      "source_location": "L42",
+      "id": "components_character_parsesheet",
+      "community": 8,
+      "norm_label": "parsesheet()"
+    },
+    {
+      "label": "Game.tsx",
+      "file_type": "code",
+      "source_file": "components/Game.tsx",
+      "source_location": "L1",
+      "id": "components_game_tsx",
+      "community": 3,
+      "norm_label": "game.tsx"
+    },
+    {
+      "label": "Game()",
+      "file_type": "code",
+      "source_file": "components/Game.tsx",
+      "source_location": "L17",
+      "id": "components_game_game",
+      "community": 3,
+      "norm_label": "game()"
+    },
+    {
+      "label": "MessageInput.tsx",
+      "file_type": "code",
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L1",
+      "id": "components_messageinput_tsx",
+      "community": 2,
+      "norm_label": "messageinput.tsx"
+    },
+    {
+      "label": "MessageInput()",
+      "file_type": "code",
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L10",
+      "id": "components_messageinput_messageinput",
+      "community": 2,
+      "norm_label": "messageinput()"
+    },
+    {
+      "label": "Messages.tsx",
+      "file_type": "code",
+      "source_file": "components/Messages.tsx",
+      "source_location": "L1",
+      "id": "components_messages_tsx",
+      "community": 2,
+      "norm_label": "messages.tsx"
+    },
+    {
+      "label": "onScroll()",
+      "file_type": "code",
+      "source_file": "components/Messages.tsx",
+      "source_location": "L48",
+      "id": "components_messages_onscroll",
+      "community": 2,
+      "norm_label": "onscroll()"
+    },
+    {
+      "label": "ConvexClientProvider.tsx",
+      "file_type": "code",
+      "source_file": "components/ConvexClientProvider.tsx",
+      "source_location": "L1",
+      "id": "components_convexclientprovider_tsx",
+      "community": 4,
+      "norm_label": "convexclientprovider.tsx"
+    },
+    {
+      "label": "convexUrl()",
+      "file_type": "code",
+      "source_file": "components/ConvexClientProvider.tsx",
+      "source_location": "L12",
+      "id": "components_convexclientprovider_convexurl",
+      "community": 4,
+      "norm_label": "convexurl()"
+    },
+    {
+      "label": "ConvexClientProvider()",
+      "file_type": "code",
+      "source_file": "components/ConvexClientProvider.tsx",
+      "source_location": "L22",
+      "id": "components_convexclientprovider_convexclientprovider",
+      "community": 4,
+      "norm_label": "convexclientprovider()"
+    },
+    {
+      "label": "PixiStaticMap.tsx",
+      "file_type": "code",
+      "source_file": "components/PixiStaticMap.tsx",
+      "source_location": "L1",
+      "id": "components_pixistaticmap_tsx",
+      "community": 2,
+      "norm_label": "pixistaticmap.tsx"
+    },
+    {
+      "label": "DebugTimeManager.tsx",
+      "file_type": "code",
+      "source_file": "components/DebugTimeManager.tsx",
+      "source_location": "L1",
+      "id": "components_debugtimemanager_tsx",
+      "community": 3,
+      "norm_label": "debugtimemanager.tsx"
+    },
+    {
+      "label": "update()",
+      "file_type": "code",
+      "source_file": "components/DebugTimeManager.tsx",
+      "source_location": "L63",
+      "id": "components_debugtimemanager_update",
+      "community": 3,
+      "norm_label": "update()"
+    },
+    {
+      "label": "DebugPath.tsx",
+      "file_type": "code",
+      "source_file": "components/DebugPath.tsx",
+      "source_location": "L1",
+      "id": "components_debugpath_tsx",
+      "community": 2,
+      "norm_label": "debugpath.tsx"
+    },
+    {
+      "label": "DebugPath()",
+      "file_type": "code",
+      "source_file": "components/DebugPath.tsx",
+      "source_location": "L8",
+      "id": "components_debugpath_debugpath",
+      "community": 2,
+      "norm_label": "debugpath()"
+    },
+    {
+      "label": "debugColor()",
+      "file_type": "code",
+      "source_file": "components/DebugPath.tsx",
+      "source_location": "L34",
+      "id": "components_debugpath_debugcolor",
+      "community": 2,
+      "norm_label": "debugcolor()"
+    },
+    {
+      "label": "PixiViewport.tsx",
+      "file_type": "code",
+      "source_file": "components/PixiViewport.tsx",
+      "source_location": "L1",
+      "id": "components_pixiviewport_tsx",
+      "community": 2,
+      "norm_label": "pixiviewport.tsx"
+    },
+    {
+      "label": "create()",
+      "file_type": "code",
+      "source_file": "components/PixiViewport.tsx",
+      "source_location": "L22",
+      "id": "components_pixiviewport_create",
+      "community": 2,
+      "norm_label": "create()"
+    },
+    {
+      "label": "applyProps()",
+      "file_type": "code",
+      "source_file": "components/PixiViewport.tsx",
+      "source_location": "L47",
+      "id": "components_pixiviewport_applyprops",
+      "community": 2,
+      "norm_label": "applyprops()"
+    },
+    {
+      "label": "FreezeButton.tsx",
+      "file_type": "code",
+      "source_file": "components/FreezeButton.tsx",
+      "source_location": "L1",
+      "id": "components_freezebutton_tsx",
+      "community": 4,
+      "norm_label": "freezebutton.tsx"
+    },
+    {
+      "label": "FreezeButton()",
+      "file_type": "code",
+      "source_file": "components/FreezeButton.tsx",
+      "source_location": "L5",
+      "id": "components_freezebutton_freezebutton",
+      "community": 4,
+      "norm_label": "freezebutton()"
+    },
+    {
+      "label": "PoweredByConvex.tsx",
+      "file_type": "code",
+      "source_file": "components/PoweredByConvex.tsx",
+      "source_location": "L1",
+      "id": "components_poweredbyconvex_tsx",
+      "community": 4,
+      "norm_label": "poweredbyconvex.tsx"
+    },
+    {
+      "label": "PoweredByConvex()",
+      "file_type": "code",
+      "source_file": "components/PoweredByConvex.tsx",
+      "source_location": "L2",
+      "id": "components_poweredbyconvex_poweredbyconvex",
+      "community": 4,
+      "norm_label": "poweredbyconvex()"
+    },
+    {
+      "label": "PixiGame.tsx",
+      "file_type": "code",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L1",
+      "id": "components_pixigame_tsx",
+      "community": 2,
+      "norm_label": "pixigame.tsx"
+    },
+    {
+      "label": "onMapPointerDown()",
+      "file_type": "code",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L40",
+      "id": "components_pixigame_onmappointerdown",
+      "community": 2,
+      "norm_label": "onmappointerdown()"
+    },
+    {
+      "label": "onMapPointerUp()",
+      "file_type": "code",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L50",
+      "id": "components_pixigame_onmappointerup",
+      "community": 2,
+      "norm_label": "onmappointerup()"
+    },
+    {
+      "label": "PositionIndicator.tsx",
+      "file_type": "code",
+      "source_file": "components/PositionIndicator.tsx",
+      "source_location": "L1",
+      "id": "components_positionindicator_tsx",
+      "community": 2,
+      "norm_label": "positionindicator.tsx"
+    },
+    {
+      "label": "PositionIndicator()",
+      "file_type": "code",
+      "source_file": "components/PositionIndicator.tsx",
+      "source_location": "L8",
+      "id": "components_positionindicator_positionindicator",
+      "community": 2,
+      "norm_label": "positionindicator()"
+    },
+    {
+      "label": "Player.tsx",
+      "file_type": "code",
+      "source_file": "components/Player.tsx",
+      "source_location": "L1",
+      "id": "components_player_tsx",
+      "community": 8,
+      "norm_label": "player.tsx"
+    },
+    {
+      "label": "Player()",
+      "file_type": "code",
+      "source_file": "components/Player.tsx",
+      "source_location": "L18",
+      "id": "components_player_player",
+      "community": 8,
+      "norm_label": "player()"
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "components/buttons/Button.tsx",
+      "source_location": "L1",
+      "id": "components_buttons_button_tsx",
+      "community": 4,
+      "norm_label": "button.tsx"
+    },
+    {
+      "label": "Button()",
+      "file_type": "code",
+      "source_file": "components/buttons/Button.tsx",
+      "source_location": "L4",
+      "id": "buttons_button_button",
+      "community": 4,
+      "norm_label": "button()"
+    },
+    {
+      "label": "InteractButton.tsx",
+      "file_type": "code",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L1",
+      "id": "components_buttons_interactbutton_tsx",
+      "community": 3,
+      "norm_label": "interactbutton.tsx"
+    },
+    {
+      "label": "joinOrLeaveGame()",
+      "file_type": "code",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L47",
+      "id": "buttons_interactbutton_joinorleavegame",
+      "community": 3,
+      "norm_label": "joinorleavegame()"
+    },
+    {
+      "label": "LoginButton.tsx",
+      "file_type": "code",
+      "source_file": "components/buttons/LoginButton.tsx",
+      "source_location": "L1",
+      "id": "components_buttons_loginbutton_tsx",
+      "community": 10,
+      "norm_label": "loginbutton.tsx"
+    },
+    {
+      "label": "LoginButton()",
+      "file_type": "code",
+      "source_file": "components/buttons/LoginButton.tsx",
+      "source_location": "L3",
+      "id": "buttons_loginbutton_loginbutton",
+      "community": 10,
+      "norm_label": "loginbutton()"
+    },
+    {
+      "label": "MusicButton.tsx",
+      "file_type": "code",
+      "source_file": "components/buttons/MusicButton.tsx",
+      "source_location": "L1",
+      "id": "components_buttons_musicbutton_tsx",
+      "community": 4,
+      "norm_label": "musicbutton.tsx"
+    },
+    {
+      "label": "MusicButton()",
+      "file_type": "code",
+      "source_file": "components/buttons/MusicButton.tsx",
+      "source_location": "L8",
+      "id": "buttons_musicbutton_musicbutton",
+      "community": 4,
+      "norm_label": "musicbutton()"
+    },
+    {
+      "label": "useHistoricalTime.ts",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L1",
+      "id": "hooks_usehistoricaltime_ts",
+      "community": 3,
+      "norm_label": "usehistoricaltime.ts"
+    },
+    {
+      "label": "useHistoricalTime()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L4",
+      "id": "hooks_usehistoricaltime_usehistoricaltime",
+      "community": 3,
+      "norm_label": "usehistoricaltime()"
+    },
+    {
+      "label": "HistoricalTimeManager",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L29",
+      "id": "hooks_usehistoricaltime_historicaltimemanager",
+      "community": 3,
+      "norm_label": "historicaltimemanager"
+    },
+    {
+      "label": ".receive()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L37",
+      "id": "hooks_usehistoricaltime_historicaltimemanager_receive",
+      "community": 3,
+      "norm_label": ".receive()"
+    },
+    {
+      "label": ".historicalServerTime()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L59",
+      "id": "hooks_usehistoricaltime_historicaltimemanager_historicalservertime",
+      "community": 3,
+      "norm_label": ".historicalservertime()"
+    },
+    {
+      "label": ".bufferHealth()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L125",
+      "id": "hooks_usehistoricaltime_historicaltimemanager_bufferhealth",
+      "community": 3,
+      "norm_label": ".bufferhealth()"
+    },
+    {
+      "label": ".clockSkew()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L133",
+      "id": "hooks_usehistoricaltime_historicaltimemanager_clockskew",
+      "community": 3,
+      "norm_label": ".clockskew()"
+    },
+    {
+      "label": "useWorldHeartbeat.ts",
+      "file_type": "code",
+      "source_file": "hooks/useWorldHeartbeat.ts",
+      "source_location": "L1",
+      "id": "hooks_useworldheartbeat_ts",
+      "community": 3,
+      "norm_label": "useworldheartbeat.ts"
+    },
+    {
+      "label": "useWorldHeartbeat()",
+      "file_type": "code",
+      "source_file": "hooks/useWorldHeartbeat.ts",
+      "source_location": "L6",
+      "id": "hooks_useworldheartbeat_useworldheartbeat",
+      "community": 3,
+      "norm_label": "useworldheartbeat()"
+    },
+    {
+      "label": "sendInput.ts",
+      "file_type": "code",
+      "source_file": "hooks/sendInput.ts",
+      "source_location": "L1",
+      "id": "hooks_sendinput_ts",
+      "community": 2,
+      "norm_label": "sendinput.ts"
+    },
+    {
+      "label": "waitForInput()",
+      "file_type": "code",
+      "source_file": "hooks/sendInput.ts",
+      "source_location": "L6",
+      "id": "hooks_sendinput_waitforinput",
+      "community": 3,
+      "norm_label": "waitforinput()"
+    },
+    {
+      "label": "useSendInput()",
+      "file_type": "code",
+      "source_file": "hooks/sendInput.ts",
+      "source_location": "L42",
+      "id": "hooks_sendinput_usesendinput",
+      "community": 2,
+      "norm_label": "usesendinput()"
+    },
+    {
+      "label": "serverGame.ts",
+      "file_type": "code",
+      "source_file": "hooks/serverGame.ts",
+      "source_location": "L1",
+      "id": "hooks_servergame_ts",
+      "community": 3,
+      "norm_label": "servergame.ts"
+    },
+    {
+      "label": "useServerGame()",
+      "file_type": "code",
+      "source_file": "hooks/serverGame.ts",
+      "source_location": "L21",
+      "id": "hooks_servergame_useservergame",
+      "community": 3,
+      "norm_label": "useservergame()"
+    },
+    {
+      "label": "useHistoricalValue.ts",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L1",
+      "id": "hooks_usehistoricalvalue_ts",
+      "community": 8,
+      "norm_label": "usehistoricalvalue.ts"
+    },
+    {
+      "label": "useHistoricalValue()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L4",
+      "id": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "community": 8,
+      "norm_label": "usehistoricalvalue()"
+    },
+    {
+      "label": "HistoryManager",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L33",
+      "id": "hooks_usehistoricalvalue_historymanager",
+      "community": 8,
+      "norm_label": "historymanager"
+    },
+    {
+      "label": ".receive()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L36",
+      "id": "hooks_usehistoricalvalue_historymanager_receive",
+      "community": 8,
+      "norm_label": ".receive()"
+    },
+    {
+      "label": ".query()",
+      "file_type": "code",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L50",
+      "id": "hooks_usehistoricalvalue_historymanager_query",
+      "community": 8,
+      "norm_label": ".query()"
+    },
+    {
+      "label": "mapfile.js",
+      "file_type": "code",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L1",
+      "id": "editor_mapfile_js",
+      "community": 5,
+      "norm_label": "mapfile.js"
+    },
+    {
+      "label": "generate_preamble()",
+      "file_type": "code",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L7",
+      "id": "editor_mapfile_generate_preamble",
+      "community": 5,
+      "norm_label": "generate_preamble()"
+    },
+    {
+      "label": "write_map_file()",
+      "file_type": "code",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L25",
+      "id": "editor_mapfile_write_map_file",
+      "community": 5,
+      "norm_label": "write_map_file()"
+    },
+    {
+      "label": "generate_level_file()",
+      "file_type": "code",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L101",
+      "id": "editor_mapfile_generate_level_file",
+      "community": 5,
+      "norm_label": "generate_level_file()"
+    },
+    {
+      "label": "lecontext.js",
+      "file_type": "code",
+      "source_file": "editor/lecontext.js",
+      "source_location": "L1",
+      "id": "editor_lecontext_js",
+      "community": 5,
+      "norm_label": "lecontext.js"
+    },
+    {
+      "label": "ContextSingleton()",
+      "file_type": "code",
+      "source_file": "editor/lecontext.js",
+      "source_location": "L6",
+      "id": "editor_lecontext_contextsingleton",
+      "community": 5,
+      "norm_label": "contextsingleton()"
+    },
+    {
+      "label": "leconfig.js",
+      "file_type": "code",
+      "source_file": "editor/leconfig.js",
+      "source_location": "L1",
+      "id": "editor_leconfig_js",
+      "community": 5,
+      "norm_label": "leconfig.js"
+    },
+    {
+      "label": "sehtmlui.js",
+      "file_type": "code",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L1",
+      "id": "editor_sehtmlui_js",
+      "community": 6,
+      "norm_label": "sehtmlui.js"
+    },
+    {
+      "label": "initMainHTMLWindow()",
+      "file_type": "code",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L9",
+      "id": "editor_sehtmlui_initmainhtmlwindow",
+      "community": 6,
+      "norm_label": "initmainhtmlwindow()"
+    },
+    {
+      "label": "initCompositePNGLoader()",
+      "file_type": "code",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L33",
+      "id": "editor_sehtmlui_initcompositepngloader",
+      "community": 6,
+      "norm_label": "initcompositepngloader()"
+    },
+    {
+      "label": "initTilesetLoader()",
+      "file_type": "code",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L52",
+      "id": "editor_sehtmlui_inittilesetloader",
+      "community": 6,
+      "norm_label": "inittilesetloader()"
+    },
+    {
+      "label": "se.js",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1",
+      "id": "editor_se_js",
+      "community": 1,
+      "norm_label": "se.js"
+    },
+    {
+      "label": "tileset_index_from_coords()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L40",
+      "id": "editor_se_tileset_index_from_coords",
+      "community": 1,
+      "norm_label": "tileset_index_from_coords()"
+    },
+    {
+      "label": "level_index_from_coords()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L45",
+      "id": "editor_se_level_index_from_coords",
+      "community": 1,
+      "norm_label": "level_index_from_coords()"
+    },
+    {
+      "label": "tileset_index_from_px()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L51",
+      "id": "editor_se_tileset_index_from_px",
+      "community": 1,
+      "norm_label": "tileset_index_from_px()"
+    },
+    {
+      "label": "level_index_from_px()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L59",
+      "id": "editor_se_level_index_from_px",
+      "community": 1,
+      "norm_label": "level_index_from_px()"
+    },
+    {
+      "label": "tileset_coords_from_index()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L65",
+      "id": "editor_se_tileset_coords_from_index",
+      "community": 1,
+      "norm_label": "tileset_coords_from_index()"
+    },
+    {
+      "label": "tileset_px_from_index()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L73",
+      "id": "editor_se_tileset_px_from_index",
+      "community": 1,
+      "norm_label": "tileset_px_from_index()"
+    },
+    {
+      "label": "sprite_from_px()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L80",
+      "id": "editor_se_sprite_from_px",
+      "community": 1,
+      "norm_label": "sprite_from_px()"
+    },
+    {
+      "label": "DragState()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L101",
+      "id": "editor_se_dragstate",
+      "community": 1,
+      "norm_label": "dragstate()"
+    },
+    {
+      "label": "LayerContext",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L115",
+      "id": "editor_se_layercontext",
+      "community": 7,
+      "norm_label": "layercontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L117",
+      "id": "editor_se_layercontext_constructor",
+      "community": 7,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".loadFromMapFile()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L159",
+      "id": "editor_se_layercontext_loadfrommapfile",
+      "community": 7,
+      "norm_label": ".loadfrommapfile()"
+    },
+    {
+      "label": ".drawFilter()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L185",
+      "id": "editor_se_layercontext_drawfilter",
+      "community": 7,
+      "norm_label": ".drawfilter()"
+    },
+    {
+      "label": ".addTileLevelCoords()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L211",
+      "id": "editor_se_layercontext_addtilelevelcoords",
+      "community": 7,
+      "norm_label": ".addtilelevelcoords()"
+    },
+    {
+      "label": ".deleteFromIndex()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L217",
+      "id": "editor_se_layercontext_deletefromindex",
+      "community": 7,
+      "norm_label": ".deletefromindex()"
+    },
+    {
+      "label": ".addTileLevelPx()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L241",
+      "id": "editor_se_layercontext_addtilelevelpx",
+      "community": 7,
+      "norm_label": ".addtilelevelpx()"
+    },
+    {
+      "label": ".updateAnimatedTiles()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L289",
+      "id": "editor_se_layercontext_updateanimatedtiles",
+      "community": 7,
+      "norm_label": ".updateanimatedtiles()"
+    },
+    {
+      "label": "TilesetContext",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L314",
+      "id": "editor_se_tilesetcontext",
+      "community": 1,
+      "norm_label": "tilesetcontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L316",
+      "id": "editor_se_tilesetcontext_constructor",
+      "community": 1,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "CompositeContext",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L359",
+      "id": "editor_se_compositecontext",
+      "community": 1,
+      "norm_label": "compositecontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L361",
+      "id": "editor_se_compositecontext_constructor",
+      "community": 1,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "doimport()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L393",
+      "id": "editor_se_doimport",
+      "community": 1,
+      "norm_label": "doimport()"
+    },
+    {
+      "label": "resetPanes()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L406",
+      "id": "editor_se_resetpanes",
+      "community": 1,
+      "norm_label": "resetpanes()"
+    },
+    {
+      "label": "downloadpng()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L426",
+      "id": "editor_se_downloadpng",
+      "community": 1,
+      "norm_label": "downloadpng()"
+    },
+    {
+      "label": "onTilesetDragStart()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L547",
+      "id": "editor_se_ontilesetdragstart",
+      "community": 1,
+      "norm_label": "ontilesetdragstart()"
+    },
+    {
+      "label": "onTilesetDragEnd()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L567",
+      "id": "editor_se_ontilesetdragend",
+      "community": 1,
+      "norm_label": "ontilesetdragend()"
+    },
+    {
+      "label": "onTilesetDrag()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L617",
+      "id": "editor_se_ontilesetdrag",
+      "community": 1,
+      "norm_label": "ontilesetdrag()"
+    },
+    {
+      "label": "redrawGridPane()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L645",
+      "id": "editor_se_redrawgridpane",
+      "community": 1,
+      "norm_label": "redrawgridpane()"
+    },
+    {
+      "label": "redrawGrid()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L679",
+      "id": "editor_se_redrawgrid",
+      "community": 1,
+      "norm_label": "redrawgrid()"
+    },
+    {
+      "label": "centerCompositePane()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L690",
+      "id": "editor_se_centercompositepane",
+      "community": 1,
+      "norm_label": "centercompositepane()"
+    },
+    {
+      "label": "centerLayerPanes()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L696",
+      "id": "editor_se_centerlayerpanes",
+      "community": 1,
+      "norm_label": "centerlayerpanes()"
+    },
+    {
+      "label": "onLevelMouseover()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L704",
+      "id": "editor_se_onlevelmouseover",
+      "community": 1,
+      "norm_label": "onlevelmouseover()"
+    },
+    {
+      "label": "onLevelMouseOut()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L767",
+      "id": "editor_se_onlevelmouseout",
+      "community": 1,
+      "norm_label": "onlevelmouseout()"
+    },
+    {
+      "label": "onLevelMousemove()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L775",
+      "id": "editor_se_onlevelmousemove",
+      "community": 1,
+      "norm_label": "onlevelmousemove()"
+    },
+    {
+      "label": "onCompositeMousedown()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L799",
+      "id": "editor_se_oncompositemousedown",
+      "community": 1,
+      "norm_label": "oncompositemousedown()"
+    },
+    {
+      "label": "levelPlaceNoVariable()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L812",
+      "id": "editor_se_levelplacenovariable",
+      "community": 7,
+      "norm_label": "levelplacenovariable()"
+    },
+    {
+      "label": "onLevelPointerDown()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L840",
+      "id": "editor_se_onlevelpointerdown",
+      "community": 1,
+      "norm_label": "onlevelpointerdown()"
+    },
+    {
+      "label": "onLevelDrag()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L860",
+      "id": "editor_se_onleveldrag",
+      "community": 1,
+      "norm_label": "onleveldrag()"
+    },
+    {
+      "label": "onLevelCreateAnimatedSprite()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L893",
+      "id": "editor_se_onlevelcreateanimatedsprite",
+      "community": 1,
+      "norm_label": "onlevelcreateanimatedsprite()"
+    },
+    {
+      "label": "onLevelDragEnd()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L899",
+      "id": "editor_se_onleveldragend",
+      "community": 7,
+      "norm_label": "onleveldragend()"
+    },
+    {
+      "label": "initPixiApps()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1019",
+      "id": "editor_se_initpixiapps",
+      "community": 1,
+      "norm_label": "initpixiapps()"
+    },
+    {
+      "label": "initLevelLoader()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1075",
+      "id": "editor_se_initlevelloader",
+      "community": 1,
+      "norm_label": "initlevelloader()"
+    },
+    {
+      "label": "setGridSize()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1100",
+      "id": "editor_se_setgridsize",
+      "community": 1,
+      "norm_label": "setgridsize()"
+    },
+    {
+      "label": "initRadios()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1124",
+      "id": "editor_se_initradios",
+      "community": 1,
+      "norm_label": "initradios()"
+    },
+    {
+      "label": "initTilesConfig()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1140",
+      "id": "editor_se_inittilesconfig",
+      "community": 1,
+      "norm_label": "inittilesconfig()"
+    },
+    {
+      "label": "initTiles()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1172",
+      "id": "editor_se_inittiles",
+      "community": 1,
+      "norm_label": "inittiles()"
+    },
+    {
+      "label": "newTilesetFromFile()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1197",
+      "id": "editor_se_newtilesetfromfile",
+      "community": 1,
+      "norm_label": "newtilesetfromfile()"
+    },
+    {
+      "label": "init()",
+      "file_type": "code",
+      "source_file": "editor/se.js",
+      "source_location": "L1202",
+      "id": "editor_se_init",
+      "community": 1,
+      "norm_label": "init()"
+    },
+    {
+      "label": "le.js",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1",
+      "id": "editor_le_js",
+      "community": 0,
+      "norm_label": "le.js"
+    },
+    {
+      "label": "tileset_index_from_coords()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L51",
+      "id": "editor_le_tileset_index_from_coords",
+      "community": 0,
+      "norm_label": "tileset_index_from_coords()"
+    },
+    {
+      "label": "level_index_from_coords()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L56",
+      "id": "editor_le_level_index_from_coords",
+      "community": 0,
+      "norm_label": "level_index_from_coords()"
+    },
+    {
+      "label": "tileset_index_from_px()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L62",
+      "id": "editor_le_tileset_index_from_px",
+      "community": 0,
+      "norm_label": "tileset_index_from_px()"
+    },
+    {
+      "label": "level_index_from_px()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L70",
+      "id": "editor_le_level_index_from_px",
+      "community": 0,
+      "norm_label": "level_index_from_px()"
+    },
+    {
+      "label": "tileset_coords_from_index()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L76",
+      "id": "editor_le_tileset_coords_from_index",
+      "community": 0,
+      "norm_label": "tileset_coords_from_index()"
+    },
+    {
+      "label": "tileset_px_from_index()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L84",
+      "id": "editor_le_tileset_px_from_index",
+      "community": 0,
+      "norm_label": "tileset_px_from_index()"
+    },
+    {
+      "label": "sprite_from_px()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L91",
+      "id": "editor_le_sprite_from_px",
+      "community": 0,
+      "norm_label": "sprite_from_px()"
+    },
+    {
+      "label": "DragState()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L102",
+      "id": "editor_le_dragstate",
+      "community": 0,
+      "norm_label": "dragstate()"
+    },
+    {
+      "label": "LayerContext",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L116",
+      "id": "editor_le_layercontext",
+      "community": 0,
+      "norm_label": "layercontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L118",
+      "id": "editor_le_layercontext_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".loadFromMapFile()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L161",
+      "id": "editor_le_layercontext_loadfrommapfile",
+      "community": 0,
+      "norm_label": ".loadfrommapfile()"
+    },
+    {
+      "label": ".drawFilter()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L187",
+      "id": "editor_le_layercontext_drawfilter",
+      "community": 0,
+      "norm_label": ".drawfilter()"
+    },
+    {
+      "label": ".addTileLevelCoords()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L213",
+      "id": "editor_le_layercontext_addtilelevelcoords",
+      "community": 0,
+      "norm_label": ".addtilelevelcoords()"
+    },
+    {
+      "label": ".addTileLevelPx()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L218",
+      "id": "editor_le_layercontext_addtilelevelpx",
+      "community": 0,
+      "norm_label": ".addtilelevelpx()"
+    },
+    {
+      "label": "TilesetContext",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L300",
+      "id": "editor_le_tilesetcontext",
+      "community": 0,
+      "norm_label": "tilesetcontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L302",
+      "id": "editor_le_tilesetcontext_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".addTileSheet()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L351",
+      "id": "editor_le_tilesetcontext_addtilesheet",
+      "community": 0,
+      "norm_label": ".addtilesheet()"
+    },
+    {
+      "label": "CompositeContext",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L369",
+      "id": "editor_le_compositecontext",
+      "community": 0,
+      "norm_label": "compositecontext"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L371",
+      "id": "editor_le_compositecontext_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "loadAnimatedSpritesFromModule()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L402",
+      "id": "editor_le_loadanimatedspritesfrommodule",
+      "community": 0,
+      "norm_label": "loadanimatedspritesfrommodule()"
+    },
+    {
+      "label": "loadMapFromModuleFinish()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L440",
+      "id": "editor_le_loadmapfrommodulefinish",
+      "community": 0,
+      "norm_label": "loadmapfrommodulefinish()"
+    },
+    {
+      "label": "loadMapFromModule()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L456",
+      "id": "editor_le_loadmapfrommodule",
+      "community": 0,
+      "norm_label": "loadmapfrommodule()"
+    },
+    {
+      "label": "downloadpng()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L462",
+      "id": "editor_le_downloadpng",
+      "community": 0,
+      "norm_label": "downloadpng()"
+    },
+    {
+      "label": "onTilesetDragStart()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L634",
+      "id": "editor_le_ontilesetdragstart",
+      "community": 0,
+      "norm_label": "ontilesetdragstart()"
+    },
+    {
+      "label": "onTilesetDragEnd()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L654",
+      "id": "editor_le_ontilesetdragend",
+      "community": 0,
+      "norm_label": "ontilesetdragend()"
+    },
+    {
+      "label": "onTilesetDrag()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L706",
+      "id": "editor_le_ontilesetdrag",
+      "community": 0,
+      "norm_label": "ontilesetdrag()"
+    },
+    {
+      "label": "redrawGrid()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L734",
+      "id": "editor_le_redrawgrid",
+      "community": 0,
+      "norm_label": "redrawgrid()"
+    },
+    {
+      "label": "centerCompositePane()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L792",
+      "id": "editor_le_centercompositepane",
+      "community": 0,
+      "norm_label": "centercompositepane()"
+    },
+    {
+      "label": "getOldTileValue()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L798",
+      "id": "editor_le_getoldtilevalue",
+      "community": 0,
+      "norm_label": "getoldtilevalue()"
+    },
+    {
+      "label": "centerLayerPanes()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L803",
+      "id": "editor_le_centerlayerpanes",
+      "community": 0,
+      "norm_label": "centerlayerpanes()"
+    },
+    {
+      "label": "onLevelMouseover()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L811",
+      "id": "editor_le_onlevelmouseover",
+      "community": 0,
+      "norm_label": "onlevelmouseover()"
+    },
+    {
+      "label": "onLevelMouseOut()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L889",
+      "id": "editor_le_onlevelmouseout",
+      "community": 0,
+      "norm_label": "onlevelmouseout()"
+    },
+    {
+      "label": "onLevelMousemove()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L901",
+      "id": "editor_le_onlevelmousemove",
+      "community": 0,
+      "norm_label": "onlevelmousemove()"
+    },
+    {
+      "label": "onCompositeMousedown()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L925",
+      "id": "editor_le_oncompositemousedown",
+      "community": 0,
+      "norm_label": "oncompositemousedown()"
+    },
+    {
+      "label": "levelPlaceNoVariable()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L938",
+      "id": "editor_le_levelplacenovariable",
+      "community": 0,
+      "norm_label": "levelplacenovariable()"
+    },
+    {
+      "label": "onLevelPointerDown()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L968",
+      "id": "editor_le_onlevelpointerdown",
+      "community": 0,
+      "norm_label": "onlevelpointerdown()"
+    },
+    {
+      "label": "onLevelDrag()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L988",
+      "id": "editor_le_onleveldrag",
+      "community": 0,
+      "norm_label": "onleveldrag()"
+    },
+    {
+      "label": "onLevelDragEnd()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1022",
+      "id": "editor_le_onleveldragend",
+      "community": 0,
+      "norm_label": "onleveldragend()"
+    },
+    {
+      "label": "initPixiApps()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1160",
+      "id": "editor_le_initpixiapps",
+      "community": 0,
+      "norm_label": "initpixiapps()"
+    },
+    {
+      "label": "setGridSize()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1210",
+      "id": "editor_le_setgridsize",
+      "community": 0,
+      "norm_label": "setgridsize()"
+    },
+    {
+      "label": "initRadios()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1236",
+      "id": "editor_le_initradios",
+      "community": 0,
+      "norm_label": "initradios()"
+    },
+    {
+      "label": "initTilesSync()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1253",
+      "id": "editor_le_inittilessync",
+      "community": 0,
+      "norm_label": "inittilessync()"
+    },
+    {
+      "label": "initTilesConfig()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1291",
+      "id": "editor_le_inittilesconfig",
+      "community": 0,
+      "norm_label": "inittilesconfig()"
+    },
+    {
+      "label": "initTiles()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1330",
+      "id": "editor_le_inittiles",
+      "community": 0,
+      "norm_label": "inittiles()"
+    },
+    {
+      "label": "init()",
+      "file_type": "code",
+      "source_file": "editor/le.js",
+      "source_location": "L1355",
+      "id": "editor_le_init",
+      "community": 0,
+      "norm_label": "init()"
+    },
+    {
+      "label": "seconfig.js",
+      "file_type": "code",
+      "source_file": "editor/seconfig.js",
+      "source_location": "L1",
+      "id": "editor_seconfig_js",
+      "community": 6,
+      "norm_label": "seconfig.js"
+    },
+    {
+      "label": "lehtmlui.js",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L1",
+      "id": "editor_lehtmlui_js",
+      "community": 5,
+      "norm_label": "lehtmlui.js"
+    },
+    {
+      "label": "initMainHTMLWindow()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L9",
+      "id": "editor_lehtmlui_initmainhtmlwindow",
+      "community": 5,
+      "norm_label": "initmainhtmlwindow()"
+    },
+    {
+      "label": "initCompositePNGLoader()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L41",
+      "id": "editor_lehtmlui_initcompositepngloader",
+      "community": 5,
+      "norm_label": "initcompositepngloader()"
+    },
+    {
+      "label": "initSpriteSheetLoader()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L61",
+      "id": "editor_lehtmlui_initspritesheetloader",
+      "community": 5,
+      "norm_label": "initspritesheetloader()"
+    },
+    {
+      "label": "initTilesetLoader()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L81",
+      "id": "editor_lehtmlui_inittilesetloader",
+      "community": 5,
+      "norm_label": "inittilesetloader()"
+    },
+    {
+      "label": "doimport()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L99",
+      "id": "editor_lehtmlui_doimport",
+      "community": 5,
+      "norm_label": "doimport()"
+    },
+    {
+      "label": "initLevelLoader()",
+      "file_type": "code",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L112",
+      "id": "editor_lehtmlui_initlevelloader",
+      "community": 5,
+      "norm_label": "initlevelloader()"
+    },
+    {
+      "label": "undo.js",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L1",
+      "id": "editor_undo_js",
+      "community": 9,
+      "norm_label": "undo.js"
+    },
+    {
+      "label": "undo_mark_task_start()",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L6",
+      "id": "editor_undo_undo_mark_task_start",
+      "community": 9,
+      "norm_label": "undo_mark_task_start()"
+    },
+    {
+      "label": "undo_add_index_to_task()",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L11",
+      "id": "editor_undo_undo_add_index_to_task",
+      "community": 9,
+      "norm_label": "undo_add_index_to_task()"
+    },
+    {
+      "label": "undo_mark_task_end()",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L15",
+      "id": "editor_undo_undo_mark_task_end",
+      "community": 9,
+      "norm_label": "undo_mark_task_end()"
+    },
+    {
+      "label": "undo_add_single_index_as_task()",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L23",
+      "id": "editor_undo_undo_add_single_index_as_task",
+      "community": 9,
+      "norm_label": "undo_add_single_index_as_task()"
+    },
+    {
+      "label": "undo_pop()",
+      "file_type": "code",
+      "source_file": "editor/undo.js",
+      "source_location": "L29",
+      "id": "editor_undo_undo_pop",
+      "community": 9,
+      "norm_label": "undo_pop()"
+    },
+    {
+      "label": "eutils.js",
+      "file_type": "code",
+      "source_file": "editor/eutils.js",
+      "source_location": "L1",
+      "id": "editor_eutils_js",
+      "community": 6,
+      "norm_label": "eutils.js"
+    },
+    {
+      "label": "download()",
+      "file_type": "code",
+      "source_file": "editor/eutils.js",
+      "source_location": "L3",
+      "id": "editor_eutils_download",
+      "community": 6,
+      "norm_label": "download()"
+    },
+    {
+      "label": "spritefile.js",
+      "file_type": "code",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L1",
+      "id": "editor_spritefile_js",
+      "community": 6,
+      "norm_label": "spritefile.js"
+    },
+    {
+      "label": "generate_preamble()",
+      "file_type": "code",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L6",
+      "id": "editor_spritefile_generate_preamble",
+      "community": 6,
+      "norm_label": "generate_preamble()"
+    },
+    {
+      "label": "download()",
+      "file_type": "code",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L14",
+      "id": "editor_spritefile_download",
+      "community": 6,
+      "norm_label": "download()"
+    },
+    {
+      "label": "generate_sprite_file()",
+      "file_type": "code",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L32",
+      "id": "editor_spritefile_generate_sprite_file",
+      "community": 6,
+      "norm_label": "generate_sprite_file()"
+    },
+    {
+      "label": "secontext.js",
+      "file_type": "code",
+      "source_file": "editor/secontext.js",
+      "source_location": "L1",
+      "id": "editor_secontext_js",
+      "community": 6,
+      "norm_label": "secontext.js"
+    },
+    {
+      "label": "ContextSingleton()",
+      "file_type": "code",
+      "source_file": "editor/secontext.js",
+      "source_location": "L6",
+      "id": "editor_secontext_contextsingleton",
+      "community": 6,
+      "norm_label": "contextsingleton()"
+    },
+    {
+      "label": "mage3.js",
+      "file_type": "code",
+      "source_file": "editor/maps/mage3.js",
+      "source_location": "L1",
+      "id": "editor_maps_mage3_js",
+      "community": 12,
+      "norm_label": "mage3.js"
+    },
+    {
+      "label": "serene.js",
+      "file_type": "code",
+      "source_file": "editor/maps/serene.js",
+      "source_location": "L1",
+      "id": "editor_maps_serene_js",
+      "community": 13,
+      "norm_label": "serene.js"
+    },
+    {
+      "label": "gentle.js",
+      "file_type": "code",
+      "source_file": "editor/maps/gentle.js",
+      "source_location": "L1",
+      "id": "editor_maps_gentle_js",
+      "community": 14,
+      "norm_label": "gentle.js"
+    },
+    {
+      "label": "gentle-full.js",
+      "file_type": "code",
+      "source_file": "editor/maps/gentle-full.js",
+      "source_location": "L1",
+      "id": "editor_maps_gentle_full_js",
+      "community": 15,
+      "norm_label": "gentle-full.js"
+    },
+    {
+      "label": "gentleanim.js",
+      "file_type": "code",
+      "source_file": "editor/maps/gentleanim.js",
+      "source_location": "L1",
+      "id": "editor_maps_gentleanim_js",
+      "community": 16,
+      "norm_label": "gentleanim.js"
+    }
+  ],
+  "links": [
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "main.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "main_tsx",
+      "target": "app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "main.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "main_tsx",
+      "target": "components_convexclientprovider_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "toasts.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "toasts_ts",
+      "target": "src_toasts_toastonerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "toasts_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "toasts_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "src_toasts_toastonerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "src_toasts_toastonerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "components_playerdetails_onstartconversation",
+      "target": "src_toasts_toastonerror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "components_playerdetails_onacceptinvite",
+      "target": "src_toasts_toastonerror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "components_playerdetails_onrejectinvite",
+      "target": "src_toasts_toastonerror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "components_playerdetails_onleaveconversation",
+      "target": "src_toasts_toastonerror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "components_pixigame_onmappointerup",
+      "target": "src_toasts_toastonerror"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_game_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_buttons_musicbutton_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_buttons_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_buttons_interactbutton_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_freezebutton_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "components_poweredbyconvex_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "App.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "app_tsx",
+      "target": "src_app_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_player_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_messages_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "hooks_sendinput_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "hooks_sendinput_usesendinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "hooks_servergame_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_playerdetails_onstartconversation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_playerdetails_onacceptinvite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_playerdetails_onrejectinvite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_playerdetails_onleaveconversation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PlayerDetails.tsx",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "components_playerdetails_tsx",
+      "target": "components_playerdetails_pendingsuffix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "components_playerdetails_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Character.tsx",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "components_character_tsx",
+      "target": "components_character_parsesheet",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Player.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_player_tsx",
+      "target": "components_character_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_game_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_useworldheartbeat_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_useworldheartbeat_useworldheartbeat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_usehistoricaltime_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_usehistoricaltime_usehistoricaltime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "components_debugtimemanager_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_servergame_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "hooks_servergame_useservergame",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Game.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "components_game_tsx",
+      "target": "components_game_game",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/Game.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "components_game_game",
+      "target": "hooks_servergame_useservergame"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/Game.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "components_game_game",
+      "target": "hooks_useworldheartbeat_useworldheartbeat"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/Game.tsx",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "components_game_game",
+      "target": "hooks_usehistoricaltime_usehistoricaltime"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_messageinput_tsx",
+      "target": "hooks_sendinput_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_messageinput_tsx",
+      "target": "hooks_sendinput_usesendinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_messageinput_tsx",
+      "target": "components_messageinput_messageinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Messages.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_messages_tsx",
+      "target": "components_messageinput_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Messages.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_messages_tsx",
+      "target": "components_messageinput_messageinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/MessageInput.tsx",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "components_messageinput_messageinput",
+      "target": "hooks_sendinput_usesendinput"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Messages.tsx",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "components_messages_tsx",
+      "target": "components_messages_onscroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/ConvexClientProvider.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_convexclientprovider_tsx",
+      "target": "components_convexclientprovider_convexurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/ConvexClientProvider.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "components_convexclientprovider_tsx",
+      "target": "components_convexclientprovider_convexclientprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_pixistaticmap_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DebugTimeManager.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_debugtimemanager_tsx",
+      "target": "hooks_usehistoricaltime_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DebugTimeManager.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_debugtimemanager_tsx",
+      "target": "hooks_usehistoricaltime_historicaltimemanager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DebugTimeManager.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "components_debugtimemanager_tsx",
+      "target": "components_debugtimemanager_update",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DebugPath.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_debugpath_tsx",
+      "target": "components_debugpath_debugpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DebugPath.tsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "components_debugpath_tsx",
+      "target": "components_debugpath_debugcolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_debugpath_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_debugpath_debugpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiViewport.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "components_pixiviewport_tsx",
+      "target": "components_pixiviewport_create",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiViewport.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "components_pixiviewport_tsx",
+      "target": "components_pixiviewport_applyprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_pixiviewport_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FreezeButton.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_freezebutton_tsx",
+      "target": "components_buttons_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FreezeButton.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_freezebutton_tsx",
+      "target": "components_freezebutton_freezebutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PoweredByConvex.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "components_poweredbyconvex_tsx",
+      "target": "components_poweredbyconvex_poweredbyconvex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_player_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_player_player",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "hooks_sendinput_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "hooks_sendinput_usesendinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_positionindicator_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_positionindicator_positionindicator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "hooks_servergame_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_pixigame_onmappointerdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PixiGame.tsx",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "components_pixigame_tsx",
+      "target": "components_pixigame_onmappointerup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/PositionIndicator.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_positionindicator_tsx",
+      "target": "components_positionindicator_positionindicator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Player.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_player_tsx",
+      "target": "hooks_usehistoricalvalue_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Player.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_player_tsx",
+      "target": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Player.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_player_tsx",
+      "target": "hooks_servergame_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/Player.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_player_tsx",
+      "target": "components_player_player",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/Player.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "components_player_player",
+      "target": "hooks_usehistoricalvalue_usehistoricalvalue"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/Button.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_buttons_button_tsx",
+      "target": "buttons_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "components_buttons_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/MusicButton.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_buttons_musicbutton_tsx",
+      "target": "components_buttons_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "hooks_sendinput_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "hooks_sendinput_waitforinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "hooks_servergame_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "hooks_servergame_useservergame",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/InteractButton.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "components_buttons_interactbutton_tsx",
+      "target": "buttons_interactbutton_joinorleavegame",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/LoginButton.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_buttons_loginbutton_tsx",
+      "target": "buttons_loginbutton_loginbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/buttons/MusicButton.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_buttons_musicbutton_tsx",
+      "target": "buttons_musicbutton_musicbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_ts",
+      "target": "hooks_usehistoricaltime_usehistoricaltime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_ts",
+      "target": "hooks_usehistoricaltime_historicaltimemanager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_usehistoricaltime",
+      "target": "hooks_usehistoricaltime_historicaltimemanager_receive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_historicaltimemanager",
+      "target": "hooks_usehistoricaltime_historicaltimemanager_receive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_historicaltimemanager",
+      "target": "hooks_usehistoricaltime_historicaltimemanager_historicalservertime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_historicaltimemanager",
+      "target": "hooks_usehistoricaltime_historicaltimemanager_bufferhealth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalTime.ts",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "hooks_usehistoricaltime_historicaltimemanager",
+      "target": "hooks_usehistoricaltime_historicaltimemanager_clockskew",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useWorldHeartbeat.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "hooks_useworldheartbeat_ts",
+      "target": "hooks_useworldheartbeat_useworldheartbeat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/sendInput.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "hooks_sendinput_ts",
+      "target": "hooks_sendinput_waitforinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/sendInput.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "hooks_sendinput_ts",
+      "target": "hooks_sendinput_usesendinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/serverGame.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "hooks_servergame_ts",
+      "target": "hooks_servergame_useservergame",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_ts",
+      "target": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_ts",
+      "target": "hooks_usehistoricalvalue_historymanager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "target": "hooks_usehistoricalvalue_historymanager_receive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "target": "hooks_usehistoricalvalue_historymanager_query",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_historymanager",
+      "target": "hooks_usehistoricalvalue_historymanager_receive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useHistoricalValue.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "hooks_usehistoricalvalue_historymanager",
+      "target": "hooks_usehistoricalvalue_historymanager_query",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_leconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_eutils_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_lecontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_mapfile_generate_preamble",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_mapfile_write_map_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "editor_mapfile_js",
+      "target": "editor_mapfile_generate_level_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_mapfile_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "editor_mapfile_write_map_file",
+      "target": "editor_mapfile_generate_preamble",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/mapfile.js",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "editor_mapfile_generate_level_file",
+      "target": "editor_mapfile_write_map_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lecontext.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_lecontext_js",
+      "target": "editor_leconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lecontext.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "editor_lecontext_js",
+      "target": "editor_lecontext_contextsingleton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_lecontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lecontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_leconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_leconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_sehtmlui_js",
+      "target": "editor_secontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "editor_sehtmlui_js",
+      "target": "editor_seconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "editor_sehtmlui_js",
+      "target": "editor_sehtmlui_initmainhtmlwindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "editor_sehtmlui_js",
+      "target": "editor_sehtmlui_initcompositepngloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/sehtmlui.js",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "editor_sehtmlui_js",
+      "target": "editor_sehtmlui_inittilesetloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_sehtmlui_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_secontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_seconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_undo_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_spritefile_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_tileset_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_level_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_level_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_tileset_coords_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_dragstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_layercontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_tilesetcontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L359",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_compositecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L393",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_doimport",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L406",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_resetpanes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L426",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_downloadpng",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L547",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_ontilesetdragstart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L567",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_ontilesetdragend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L617",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_ontilesetdrag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L645",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_redrawgridpane",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L679",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L690",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_centercompositepane",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L696",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_centerlayerpanes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L704",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onlevelmouseover",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L767",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onlevelmouseout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L775",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onlevelmousemove",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L799",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_oncompositemousedown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L812",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_levelplacenovariable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L840",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onlevelpointerdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L860",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onleveldrag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L893",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onlevelcreateanimatedsprite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L899",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_onleveldragend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1019",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_initpixiapps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1075",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_initlevelloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1100",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_setgridsize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1124",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_initradios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1140",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_inittilesconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1172",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_inittiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1197",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_newtilesetfromfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1202",
+      "weight": 1.0,
+      "source": "editor_se_js",
+      "target": "editor_se_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "editor_se_tileset_index_from_px",
+      "target": "editor_se_tileset_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "editor_se_level_index_from_px",
+      "target": "editor_se_level_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L345",
+      "weight": 1.0,
+      "source": "editor_se_tilesetcontext_constructor",
+      "target": "editor_se_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L590",
+      "weight": 1.0,
+      "source": "editor_se_ontilesetdragend",
+      "target": "editor_se_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L260",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelpx",
+      "target": "editor_se_level_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "editor_se_tileset_px_from_index",
+      "target": "editor_se_tileset_coords_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L248",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelpx",
+      "target": "editor_se_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L724",
+      "weight": 1.0,
+      "source": "editor_se_onlevelmouseover",
+      "target": "editor_se_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelpx",
+      "target": "editor_se_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L725",
+      "weight": 1.0,
+      "source": "editor_se_onlevelmouseover",
+      "target": "editor_se_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L159",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_loadfrommapfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_drawfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L211",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_addtilelevelcoords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_deletefromindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L241",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "editor_se_layercontext",
+      "target": "editor_se_layercontext_updateanimatedtiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_constructor",
+      "target": "editor_se_layercontext_loadfrommapfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_loadfrommapfile",
+      "target": "editor_se_layercontext_addtilelevelcoords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelpx",
+      "target": "editor_se_layercontext_drawfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelcoords",
+      "target": "editor_se_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_deletefromindex",
+      "target": "editor_se_layercontext_updateanimatedtiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L271",
+      "weight": 1.0,
+      "source": "editor_se_layercontext_addtilelevelpx",
+      "target": "editor_se_layercontext_deletefromindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L824",
+      "weight": 1.0,
+      "source": "editor_se_levelplacenovariable",
+      "target": "editor_se_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L944",
+      "weight": 1.0,
+      "source": "editor_se_onleveldragend",
+      "target": "editor_se_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L836",
+      "weight": 1.0,
+      "source": "editor_se_levelplacenovariable",
+      "target": "editor_se_layercontext_updateanimatedtiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L316",
+      "weight": 1.0,
+      "source": "editor_se_tilesetcontext",
+      "target": "editor_se_tilesetcontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "editor_se_compositecontext",
+      "target": "editor_se_compositecontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L423",
+      "weight": 1.0,
+      "source": "editor_se_resetpanes",
+      "target": "editor_se_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L608",
+      "weight": 1.0,
+      "source": "editor_se_ontilesetdragend",
+      "target": "editor_se_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L681",
+      "weight": 1.0,
+      "source": "editor_se_redrawgrid",
+      "target": "editor_se_redrawgridpane",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1121",
+      "weight": 1.0,
+      "source": "editor_se_setgridsize",
+      "target": "editor_se_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1214",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L807",
+      "weight": 1.0,
+      "source": "editor_se_oncompositemousedown",
+      "target": "editor_se_centerlayerpanes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L931",
+      "weight": 1.0,
+      "source": "editor_se_onleveldragend",
+      "target": "editor_se_levelplacenovariable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1207",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_initpixiapps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1210",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_initlevelloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1132",
+      "weight": 1.0,
+      "source": "editor_se_initradios",
+      "target": "editor_se_setgridsize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1208",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_initradios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1199",
+      "weight": 1.0,
+      "source": "editor_se_newtilesetfromfile",
+      "target": "editor_se_inittilesconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1205",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_inittilesconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/se.js",
+      "source_location": "L1209",
+      "weight": 1.0,
+      "source": "editor_se_init",
+      "target": "editor_se_inittiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_undo_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_lehtmlui_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_tileset_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_level_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_level_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_tileset_coords_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_dragstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_layercontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L300",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_tilesetcontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L369",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_compositecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L402",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_loadanimatedspritesfrommodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L440",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_loadmapfrommodulefinish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L456",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_loadmapfrommodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L462",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_downloadpng",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L634",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_ontilesetdragstart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L654",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_ontilesetdragend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L706",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_ontilesetdrag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L734",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L792",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_centercompositepane",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L798",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_getoldtilevalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L803",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_centerlayerpanes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L811",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onlevelmouseover",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L889",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onlevelmouseout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L901",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onlevelmousemove",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L925",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_oncompositemousedown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L938",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_levelplacenovariable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L968",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onlevelpointerdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L988",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onleveldrag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1022",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_onleveldragend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1160",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_initpixiapps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1210",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_setgridsize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1236",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_initradios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1253",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_inittilessync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1291",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_inittilesconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1330",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_inittiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1355",
+      "weight": 1.0,
+      "source": "editor_le_js",
+      "target": "editor_le_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "editor_le_tileset_index_from_px",
+      "target": "editor_le_tileset_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "editor_le_level_index_from_px",
+      "target": "editor_le_level_index_from_coords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L339",
+      "weight": 1.0,
+      "source": "editor_le_tilesetcontext_constructor",
+      "target": "editor_le_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L692",
+      "weight": 1.0,
+      "source": "editor_le_ontilesetdragend",
+      "target": "editor_le_tileset_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L263",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_addtilelevelpx",
+      "target": "editor_le_level_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L799",
+      "weight": 1.0,
+      "source": "editor_le_getoldtilevalue",
+      "target": "editor_le_level_index_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "editor_le_tileset_px_from_index",
+      "target": "editor_le_tileset_coords_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L246",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_addtilelevelpx",
+      "target": "editor_le_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L848",
+      "weight": 1.0,
+      "source": "editor_le_onlevelmouseover",
+      "target": "editor_le_tileset_px_from_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L247",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_addtilelevelpx",
+      "target": "editor_le_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L850",
+      "weight": 1.0,
+      "source": "editor_le_onlevelmouseover",
+      "target": "editor_le_sprite_from_px",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "editor_le_layercontext",
+      "target": "editor_le_layercontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "editor_le_layercontext",
+      "target": "editor_le_layercontext_loadfrommapfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "editor_le_layercontext",
+      "target": "editor_le_layercontext_drawfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "editor_le_layercontext",
+      "target": "editor_le_layercontext_addtilelevelcoords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "editor_le_layercontext",
+      "target": "editor_le_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_constructor",
+      "target": "editor_le_layercontext_loadfrommapfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_loadfrommapfile",
+      "target": "editor_le_layercontext_addtilelevelcoords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L290",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_addtilelevelpx",
+      "target": "editor_le_layercontext_drawfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "editor_le_layercontext_addtilelevelcoords",
+      "target": "editor_le_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L431",
+      "weight": 1.0,
+      "source": "editor_le_loadanimatedspritesfrommodule",
+      "target": "editor_le_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L950",
+      "weight": 1.0,
+      "source": "editor_le_levelplacenovariable",
+      "target": "editor_le_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1081",
+      "weight": 1.0,
+      "source": "editor_le_onleveldragend",
+      "target": "editor_le_layercontext_addtilelevelpx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L302",
+      "weight": 1.0,
+      "source": "editor_le_tilesetcontext",
+      "target": "editor_le_tilesetcontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L351",
+      "weight": 1.0,
+      "source": "editor_le_tilesetcontext",
+      "target": "editor_le_tilesetcontext_addtilesheet",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L371",
+      "weight": 1.0,
+      "source": "editor_le_compositecontext",
+      "target": "editor_le_compositecontext_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L453",
+      "weight": 1.0,
+      "source": "editor_le_loadmapfrommodulefinish",
+      "target": "editor_le_loadanimatedspritesfrommodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L458",
+      "weight": 1.0,
+      "source": "editor_le_loadmapfrommodule",
+      "target": "editor_le_inittilessync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L459",
+      "weight": 1.0,
+      "source": "editor_le_loadmapfrommodule",
+      "target": "editor_le_inittiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1232",
+      "weight": 1.0,
+      "source": "editor_le_setgridsize",
+      "target": "editor_le_redrawgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L946",
+      "weight": 1.0,
+      "source": "editor_le_levelplacenovariable",
+      "target": "editor_le_centercompositepane",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L949",
+      "weight": 1.0,
+      "source": "editor_le_levelplacenovariable",
+      "target": "editor_le_getoldtilevalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1080",
+      "weight": 1.0,
+      "source": "editor_le_onleveldragend",
+      "target": "editor_le_getoldtilevalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L933",
+      "weight": 1.0,
+      "source": "editor_le_oncompositemousedown",
+      "target": "editor_le_centerlayerpanes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1066",
+      "weight": 1.0,
+      "source": "editor_le_onleveldragend",
+      "target": "editor_le_levelplacenovariable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1362",
+      "weight": 1.0,
+      "source": "editor_le_init",
+      "target": "editor_le_initpixiapps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1244",
+      "weight": 1.0,
+      "source": "editor_le_initradios",
+      "target": "editor_le_setgridsize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1363",
+      "weight": 1.0,
+      "source": "editor_le_init",
+      "target": "editor_le_initradios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1360",
+      "weight": 1.0,
+      "source": "editor_le_init",
+      "target": "editor_le_inittilesconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/le.js",
+      "source_location": "L1364",
+      "weight": 1.0,
+      "source": "editor_le_init",
+      "target": "editor_le_inittiles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_seconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/secontext.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_secontext_js",
+      "target": "editor_seconfig_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_initmainhtmlwindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_initcompositepngloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_initspritesheetloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_inittilesetloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_doimport",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/lehtmlui.js",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "editor_lehtmlui_js",
+      "target": "editor_lehtmlui_initlevelloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "editor_undo_js",
+      "target": "editor_undo_undo_mark_task_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "editor_undo_js",
+      "target": "editor_undo_undo_add_index_to_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "editor_undo_js",
+      "target": "editor_undo_undo_mark_task_end",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "editor_undo_js",
+      "target": "editor_undo_undo_add_single_index_as_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "editor_undo_js",
+      "target": "editor_undo_undo_pop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "editor_undo_undo_add_single_index_as_task",
+      "target": "editor_undo_undo_mark_task_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "editor_undo_undo_add_single_index_as_task",
+      "target": "editor_undo_undo_add_index_to_task",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/undo.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "editor_undo_undo_add_single_index_as_task",
+      "target": "editor_undo_undo_mark_task_end",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/eutils.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "editor_eutils_js",
+      "target": "editor_eutils_download",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_eutils_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_secontext_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_spritefile_generate_preamble",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_spritefile_download",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "editor_spritefile_js",
+      "target": "editor_spritefile_generate_sprite_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "editor_spritefile_generate_sprite_file",
+      "target": "editor_spritefile_generate_preamble",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/spritefile.js",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "editor_spritefile_generate_sprite_file",
+      "target": "editor_spritefile_download",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "editor/secontext.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "editor_secontext_js",
+      "target": "editor_secontext_contextsingleton",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "17bc271517f46ad0d445f1a2264932bcfb04b8bc"
+}

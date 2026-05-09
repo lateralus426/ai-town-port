@@ -1,0 +1,395 @@
+{
+  "communities": {
+    "0": [
+      "editor_le_centercompositepane",
+      "editor_le_centerlayerpanes",
+      "editor_le_compositecontext",
+      "editor_le_compositecontext_constructor",
+      "editor_le_downloadpng",
+      "editor_le_dragstate",
+      "editor_le_getoldtilevalue",
+      "editor_le_init",
+      "editor_le_initpixiapps",
+      "editor_le_initradios",
+      "editor_le_inittiles",
+      "editor_le_inittilesconfig",
+      "editor_le_inittilessync",
+      "editor_le_js",
+      "editor_le_layercontext",
+      "editor_le_layercontext_addtilelevelcoords",
+      "editor_le_layercontext_addtilelevelpx",
+      "editor_le_layercontext_constructor",
+      "editor_le_layercontext_drawfilter",
+      "editor_le_layercontext_loadfrommapfile",
+      "editor_le_level_index_from_coords",
+      "editor_le_level_index_from_px",
+      "editor_le_levelplacenovariable",
+      "editor_le_loadanimatedspritesfrommodule",
+      "editor_le_loadmapfrommodule",
+      "editor_le_loadmapfrommodulefinish",
+      "editor_le_oncompositemousedown",
+      "editor_le_onleveldrag",
+      "editor_le_onleveldragend",
+      "editor_le_onlevelmousemove",
+      "editor_le_onlevelmouseout",
+      "editor_le_onlevelmouseover",
+      "editor_le_onlevelpointerdown",
+      "editor_le_ontilesetdrag",
+      "editor_le_ontilesetdragend",
+      "editor_le_ontilesetdragstart",
+      "editor_le_redrawgrid",
+      "editor_le_setgridsize",
+      "editor_le_sprite_from_px",
+      "editor_le_tileset_coords_from_index",
+      "editor_le_tileset_index_from_coords",
+      "editor_le_tileset_index_from_px",
+      "editor_le_tileset_px_from_index",
+      "editor_le_tilesetcontext",
+      "editor_le_tilesetcontext_addtilesheet",
+      "editor_le_tilesetcontext_constructor"
+    ],
+    "1": [
+      "editor_se_centercompositepane",
+      "editor_se_centerlayerpanes",
+      "editor_se_compositecontext",
+      "editor_se_compositecontext_constructor",
+      "editor_se_doimport",
+      "editor_se_downloadpng",
+      "editor_se_dragstate",
+      "editor_se_init",
+      "editor_se_initlevelloader",
+      "editor_se_initpixiapps",
+      "editor_se_initradios",
+      "editor_se_inittiles",
+      "editor_se_inittilesconfig",
+      "editor_se_js",
+      "editor_se_level_index_from_coords",
+      "editor_se_level_index_from_px",
+      "editor_se_newtilesetfromfile",
+      "editor_se_oncompositemousedown",
+      "editor_se_onlevelcreateanimatedsprite",
+      "editor_se_onleveldrag",
+      "editor_se_onlevelmousemove",
+      "editor_se_onlevelmouseout",
+      "editor_se_onlevelmouseover",
+      "editor_se_onlevelpointerdown",
+      "editor_se_ontilesetdrag",
+      "editor_se_ontilesetdragend",
+      "editor_se_ontilesetdragstart",
+      "editor_se_redrawgrid",
+      "editor_se_redrawgridpane",
+      "editor_se_resetpanes",
+      "editor_se_setgridsize",
+      "editor_se_sprite_from_px",
+      "editor_se_tileset_coords_from_index",
+      "editor_se_tileset_index_from_coords",
+      "editor_se_tileset_index_from_px",
+      "editor_se_tileset_px_from_index",
+      "editor_se_tilesetcontext",
+      "editor_se_tilesetcontext_constructor"
+    ],
+    "2": [
+      "components_debugpath_debugcolor",
+      "components_debugpath_debugpath",
+      "components_debugpath_tsx",
+      "components_messageinput_messageinput",
+      "components_messageinput_tsx",
+      "components_messages_onscroll",
+      "components_messages_tsx",
+      "components_pixigame_onmappointerdown",
+      "components_pixigame_onmappointerup",
+      "components_pixigame_tsx",
+      "components_pixistaticmap_tsx",
+      "components_pixiviewport_applyprops",
+      "components_pixiviewport_create",
+      "components_pixiviewport_tsx",
+      "components_playerdetails_onacceptinvite",
+      "components_playerdetails_onleaveconversation",
+      "components_playerdetails_onrejectinvite",
+      "components_playerdetails_onstartconversation",
+      "components_playerdetails_pendingsuffix",
+      "components_playerdetails_tsx",
+      "components_positionindicator_positionindicator",
+      "components_positionindicator_tsx",
+      "hooks_sendinput_ts",
+      "hooks_sendinput_usesendinput",
+      "src_toasts_toastonerror",
+      "toasts_ts"
+    ],
+    "3": [
+      "buttons_interactbutton_joinorleavegame",
+      "components_buttons_interactbutton_tsx",
+      "components_debugtimemanager_tsx",
+      "components_debugtimemanager_update",
+      "components_game_game",
+      "components_game_tsx",
+      "hooks_sendinput_waitforinput",
+      "hooks_servergame_ts",
+      "hooks_servergame_useservergame",
+      "hooks_usehistoricaltime_historicaltimemanager",
+      "hooks_usehistoricaltime_historicaltimemanager_bufferhealth",
+      "hooks_usehistoricaltime_historicaltimemanager_clockskew",
+      "hooks_usehistoricaltime_historicaltimemanager_historicalservertime",
+      "hooks_usehistoricaltime_historicaltimemanager_receive",
+      "hooks_usehistoricaltime_ts",
+      "hooks_usehistoricaltime_usehistoricaltime",
+      "hooks_useworldheartbeat_ts",
+      "hooks_useworldheartbeat_useworldheartbeat"
+    ],
+    "4": [
+      "app_tsx",
+      "buttons_button_button",
+      "buttons_musicbutton_musicbutton",
+      "components_buttons_button_tsx",
+      "components_buttons_musicbutton_tsx",
+      "components_convexclientprovider_convexclientprovider",
+      "components_convexclientprovider_convexurl",
+      "components_convexclientprovider_tsx",
+      "components_freezebutton_freezebutton",
+      "components_freezebutton_tsx",
+      "components_poweredbyconvex_poweredbyconvex",
+      "components_poweredbyconvex_tsx",
+      "main_tsx",
+      "src_app_home"
+    ],
+    "5": [
+      "editor_leconfig_js",
+      "editor_lecontext_contextsingleton",
+      "editor_lecontext_js",
+      "editor_lehtmlui_doimport",
+      "editor_lehtmlui_initcompositepngloader",
+      "editor_lehtmlui_initlevelloader",
+      "editor_lehtmlui_initmainhtmlwindow",
+      "editor_lehtmlui_initspritesheetloader",
+      "editor_lehtmlui_inittilesetloader",
+      "editor_lehtmlui_js",
+      "editor_mapfile_generate_level_file",
+      "editor_mapfile_generate_preamble",
+      "editor_mapfile_js",
+      "editor_mapfile_write_map_file"
+    ],
+    "6": [
+      "editor_eutils_download",
+      "editor_eutils_js",
+      "editor_seconfig_js",
+      "editor_secontext_contextsingleton",
+      "editor_secontext_js",
+      "editor_sehtmlui_initcompositepngloader",
+      "editor_sehtmlui_initmainhtmlwindow",
+      "editor_sehtmlui_inittilesetloader",
+      "editor_sehtmlui_js",
+      "editor_spritefile_download",
+      "editor_spritefile_generate_preamble",
+      "editor_spritefile_generate_sprite_file",
+      "editor_spritefile_js"
+    ],
+    "7": [
+      "editor_se_layercontext",
+      "editor_se_layercontext_addtilelevelcoords",
+      "editor_se_layercontext_addtilelevelpx",
+      "editor_se_layercontext_constructor",
+      "editor_se_layercontext_deletefromindex",
+      "editor_se_layercontext_drawfilter",
+      "editor_se_layercontext_loadfrommapfile",
+      "editor_se_layercontext_updateanimatedtiles",
+      "editor_se_levelplacenovariable",
+      "editor_se_onleveldragend"
+    ],
+    "8": [
+      "components_character_parsesheet",
+      "components_character_tsx",
+      "components_player_player",
+      "components_player_tsx",
+      "hooks_usehistoricalvalue_historymanager",
+      "hooks_usehistoricalvalue_historymanager_query",
+      "hooks_usehistoricalvalue_historymanager_receive",
+      "hooks_usehistoricalvalue_ts",
+      "hooks_usehistoricalvalue_usehistoricalvalue"
+    ],
+    "9": [
+      "editor_undo_js",
+      "editor_undo_undo_add_index_to_task",
+      "editor_undo_undo_add_single_index_as_task",
+      "editor_undo_undo_mark_task_end",
+      "editor_undo_undo_mark_task_start",
+      "editor_undo_undo_pop"
+    ],
+    "10": [
+      "buttons_loginbutton_loginbutton",
+      "components_buttons_loginbutton_tsx"
+    ],
+    "11": [
+      "vite_env_d_ts"
+    ],
+    "12": [
+      "editor_maps_mage3_js"
+    ],
+    "13": [
+      "editor_maps_serene_js"
+    ],
+    "14": [
+      "editor_maps_gentle_js"
+    ],
+    "15": [
+      "editor_maps_gentle_full_js"
+    ],
+    "16": [
+      "editor_maps_gentleanim_js"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07,
+    "1": 0.08,
+    "2": 0.13,
+    "3": 0.18,
+    "4": 0.16,
+    "5": 0.19,
+    "6": 0.21,
+    "7": 0.38,
+    "8": 0.33,
+    "9": 0.53,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_toasts_toastonerror",
+      "label": "toastOnError()",
+      "degree": 8
+    },
+    {
+      "id": "editor_se_layercontext",
+      "label": "LayerContext",
+      "degree": 8
+    },
+    {
+      "id": "editor_se_init",
+      "label": "init()",
+      "degree": 7
+    },
+    {
+      "id": "hooks_usehistoricaltime_historicaltimemanager",
+      "label": "HistoricalTimeManager",
+      "degree": 6
+    },
+    {
+      "id": "editor_se_redrawgrid",
+      "label": "redrawGrid()",
+      "degree": 6
+    },
+    {
+      "id": "editor_le_layercontext",
+      "label": "LayerContext",
+      "degree": 6
+    },
+    {
+      "id": "hooks_sendinput_usesendinput",
+      "label": "useSendInput()",
+      "degree": 5
+    },
+    {
+      "id": "hooks_usehistoricalvalue_usehistoricalvalue",
+      "label": "useHistoricalValue()",
+      "degree": 5
+    },
+    {
+      "id": "editor_le_levelplacenovariable",
+      "label": "levelPlaceNoVariable()",
+      "degree": 5
+    },
+    {
+      "id": "editor_le_init",
+      "label": "init()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "onStartConversation()",
+      "target": "toastOnError()",
+      "source_files": [
+        "components/PlayerDetails.tsx",
+        "toasts.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `onStartConversation()` unexpectedly reaches hub `toastOnError()`"
+    },
+    {
+      "source": "onAcceptInvite()",
+      "target": "toastOnError()",
+      "source_files": [
+        "components/PlayerDetails.tsx",
+        "toasts.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `onAcceptInvite()` unexpectedly reaches hub `toastOnError()`"
+    },
+    {
+      "source": "onRejectInvite()",
+      "target": "toastOnError()",
+      "source_files": [
+        "components/PlayerDetails.tsx",
+        "toasts.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `onRejectInvite()` unexpectedly reaches hub `toastOnError()`"
+    },
+    {
+      "source": "onLeaveConversation()",
+      "target": "toastOnError()",
+      "source_files": [
+        "components/PlayerDetails.tsx",
+        "toasts.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `onLeaveConversation()` unexpectedly reaches hub `toastOnError()`"
+    },
+    {
+      "source": "onMapPointerUp()",
+      "target": "toastOnError()",
+      "source_files": [
+        "components/PixiGame.tsx",
+        "toasts.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `onMapPointerUp()` unexpectedly reaches hub `toastOnError()`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `LayerContext` connect `Community 7` to `Community 1`?",
+      "why": "High betweenness centrality (0.033) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 5 inferred relationships involving `toastOnError()` (e.g. with `onStartConversation()` and `onAcceptInvite()`) actually correct?",
+      "why": "`toastOnError()` has 5 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

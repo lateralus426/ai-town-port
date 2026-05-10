@@ -20,10 +20,10 @@
 
 The frontend is **purely visual** – all game state is pulled from Convex via hooks. For Phase 1 we will **stub the world state** with static Python dictionaries (see `AGENTS.md`).
 
-## 2️⃣ Target Raylib Structure (`ai-town-py/sr/renderer/`)
+## 2️⃣ Target Raylib Structure (`ai-town-py/src/renderer/`)
 
 ```
-renderer/
+./ai-town-py/src/renderer/
 ├── main_window.py          # Raylib init, main loop, SetTargetFPS(60)
 ├── game_board.py           # Camera, map rendering, Z‑order handling
 ├── player_sprite.py        # Sprite sheet loading, animation, facing
@@ -117,7 +117,7 @@ All Raylib code **must run on the main thread** and target **60 FPS**.
     - Add any missing decoration layers.  
     - Once the basic rendering is solid, you can start adding NPC movement and real chat bubbles.
 
-## 5️⃣ Files to Create / Modify (in `ai-town-py/renderer/`)
+## 5️⃣ Files to Create / Modify (in `ai-town-py/src/renderer/`)
 
 | File | Responsibility |
 |------|-----------------|
@@ -129,7 +129,7 @@ All Raylib code **must run on the main thread** and target **60 FPS**.
 | `assets.py` | Texture loading, map JSON parsing, helper getters |
 | `state.py` (optional) | Static world data (map, characters, player) |
 
-All files should be placed under `f:\Projects\ai-TownPort\ai-town-py\renderer\`.
+All files should be placed under `./ai-town-py/src/renderer`.
 
 ## 6️⃣ Recommended Development Workflow
 

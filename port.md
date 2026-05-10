@@ -20,7 +20,7 @@
 
 The frontend is **purely visual** – all game state is pulled from Convex via hooks. For Phase 1 we will **stub the world state** with static Python dictionaries (see `AGENTS.md`).
 
-## 2️⃣ Target Raylib Structure (`ai-town-py/renderer/`)
+## 2️⃣ Target Raylib Structure (`ai-town-py/sr/renderer/`)
 
 ```
 renderer/
@@ -59,7 +59,7 @@ All Raylib code **must run on the main thread** and target **60 FPS**.
 1. **Generate the Raylib Map Data**  
    - Run the existing conversion script:  
      ```bash
-     python util/convert_map.py   # produces ai-town-py/data/gentle.json
+     python src/util/convert_map.py   # produces ai-town-py/data/gentle.json
      ```  
    - Verify the JSON contains layers (`ground`, `decorations`, `objects`, etc.).
 

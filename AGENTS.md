@@ -131,7 +131,7 @@ Before implementing any module, Pi must write findings to `./analysis/`:
 
 ## OpenSpec Workflow
 
-1. Read `./openspec/AGENTS.md` at session start
+1. Read `./AGENTS.md` at session start
 2. For each module: check `./openspec/changes/` for an active proposal
 3. If no proposal exists: create `proposal.md` + `tasks.md` in a new change folder, stop, and wait
 4. If proposal is approved: implement per `tasks.md`, then run `openspec archive <change-name>`
